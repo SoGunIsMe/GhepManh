@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ghép Mảnh</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="top">
+    <button id="backBtn" class="icon-btn hidden" aria-label="Quay lại"></button>
+    <div id="title">Ghép Mảnh</div>
+    <div id="starsNow" class="hidden"></div>
+    <button id="muteBtn" class="icon-btn" aria-label="Bật/tắt âm thanh"></button>
+  </header>
+
+  <section id="home">
+    <div class="hero">
+      <div class="hero-art" id="heroArt"></div>
+      <h1>Ghép Mảnh</h1>
+      <p>Xếp kín bảng · cắt mảnh thừa để dành · mở khoá hình mới</p>
+    </div>
+    <div class="progress"><span id="progText"></span><div class="bar"><i id="progBar"></i></div></div>
+    <div id="levels"></div>
+    <div class="home-actions">
+      <button id="galleryBtn" class="soft"></button>
+      <button id="howBtn" class="soft"></button>
+    </div>
+  </section>
+
+  <section id="play" class="hidden">
+    <div id="hint"></div>
+    <div id="boardWrap"><div id="board"></div></div>
+    <div id="tools">
+      <button id="rotBtn" class="tool"></button>
+      <button id="flipBtn" class="tool"></button>
+      <button id="cutBtn" class="tool"></button>
+      <button id="fillBtn" class="tool"></button>
+      <button id="undoBtn" class="tool"></button>
+      <button id="resetBtn" class="tool"></button>
+    </div>
+    <div class="tray-label">Mảnh của màn này</div>
+    <div id="tray" class="tray"></div>
+    <div class="tray-label" id="bagLabel">Túi mảnh thừa <span>(để dành từ các màn trước)</span></div>
+    <div id="bag" class="tray bag"></div>
+  </section>
+
+  <section id="gallery" class="hidden">
+    <h2>Bộ sưu tập hình</h2>
+    <p class="sub" id="galText"></p>
+    <div id="galBody"></div>
+  </section>
+</div>
+
+<div id="float"></div>
+<div id="modal" class="hidden"></div>
+<div id="toast"></div>
+
+<script src="src/logic.js"></script>
+<script src="src/ui.js"></script>
+</body>
+</html>
